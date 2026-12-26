@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirm your email — STL project gallery</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f5;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #18181b;
+    "
+  >
+    <table
+      role="presentation"
+      width="100%"
+      cellspacing="0"
+      cellpadding="0"
+      style="background-color: #f4f4f5; padding: 40px 16px"
+    >
+      <tr>
+        <td align="center">
+          <table
+            role="presentation"
+            width="100%"
+            cellspacing="0"
+            cellpadding="0"
+            style="
+              max-width: 520px;
+              background-color: #ffffff;
+              border: 1px solid #e4e4e7;
+              border-radius: 16px;
+              overflow: hidden;
+            "
+          >
+            <!-- Top Accent Bar -->
+            <tr>
+              <td
+                style="
+                  height: 4px;
+                  background: linear-gradient(90deg, #059669 0%, #14b8a6 100%);
+                "
+              ></td>
+            </tr>
+
+            <!-- Header -->
+            <tr>
+              <td style="padding: 32px 32px 16px 32px">
+                <table role="presentation" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td
+                      style="
+                        width: 34px;
+                        height: 34px;
+                        background-color: #059669;
+                        border-radius: 8px;
+                        text-align: center;
+                        vertical-align: middle;
+                        color: #ffffff;
+                        font-weight: 700;
+                        font-size: 16px;
+                      "
+                    >
+                      S
+                    </td>
+                    <td
+                      style="
+                        padding-left: 10px;
+                        font-size: 18px;
+                        font-weight: 700;
+                        color: #18181b;
+                        letter-spacing: -0.02em;
+                      "
+                    >
+                      STL <span style="color: #059669">project gallery</span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Body -->
+            <tr>
+              <td style="padding: 8px 32px 24px 32px">
+                <h1
+                  style="
+                    margin: 0 0 12px 0;
+                    font-size: 24px;
+                    font-weight: 700;
+                    color: #18181b;
+                    letter-spacing: -0.02em;
+                  "
+                >
+                  Confirm your email address
+                </h1>
+                <p
+                  style="
+                    margin: 0 0 24px 0;
+                    font-size: 15px;
+                    line-height: 1.6;
+                    color: #52525b;
+                  "
+                >
+                  Thanks for joining <strong>STL project gallery</strong>. Click the button below to
+                  verify your email address. Once confirmed, you&apos;ll be taken to the login page
+                  where you can sign in and explore or like projects.
+                </p>
+
+                <!-- CTA Button -->
+                <table role="presentation" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td
+                      align="center"
+                      style="border-radius: 10px; background-color: #059669"
+                    >
+                      <a
+                        href="{{ .ConfirmationURL }}"
+                        target="_blank"
+                        style="
+                          display: inline-block;
+                          padding: 13px 26px;
+                          font-size: 14px;
+                          font-weight: 600;
+                          color: #ffffff;
+                          text-decoration: none;
+                          border-radius: 10px;
+                        "
+                      >
+                        Confirm my email &rarr;
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+
+                <p
+                  style="
+                    margin: 24px 0 0 0;
+                    font-size: 12px;
+                    line-height: 1.5;
+                    color: #71717a;
+                  "
+                >
+                  Or copy and paste this link into your browser:<br />
+                  <a
+                    href="{{ .ConfirmationURL }}"
+                    style="color: #059669; word-break: break-all"
+                  >
+                    {{ .ConfirmationURL }}
+                  </a>
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  padding: 18px 32px;
+                  background-color: #fafafa;
+                  border-top: 1px solid #e4e4e7;
+                  font-size: 12px;
+                  line-height: 1.5;
+                  color: #71717a;
+                "
+              >
+                If you didn&apos;t create an account on STL project gallery, you can safely ignore
+                this email.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
